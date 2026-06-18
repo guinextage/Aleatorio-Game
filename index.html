@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jogo da Adivinhação</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Jogo da Adivinhação</h1>
+
+      <section class="card">
+        <div class="row">
+          <label for="chute">Digite seu chute (1-100):</label>
+          <input id="chute" type="number" min="1" max="100" inputmode="numeric" placeholder="Ex: 42" />
+        </div>
+
+        <div class="row buttons">
+          <button id="btnChutar" type="button">Chutar</button>
+          <button id="btnReiniciar" type="button" class="secondary">Reiniciar</button>
+        </div>
+
+        <p id="feedback" class="feedback" aria-live="polite">Faça um chute para começar.</p>
+
+        <div class="meta">
+          <p><strong>Tentativas:</strong> <span id="tentativas">0</span></p>
+          <p><strong>Pontuação:</strong> <span id="pontuacao">100</span></p>
+        </div>
+
+        <div class="row">
+          <h2>Histórico de tentativas</h2>
+          <ul id="historico" class="historico"></ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/game.js"></script>
+  </body>
+</html>
+
